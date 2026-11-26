@@ -1,0 +1,6 @@
+FILE INTEGRITY VERIFICATION REPORT
+----------------------------------
+File: test-files/sample.txt
+Original Hash: ccfc6ab3ab65db38b57d7ec1ea30dd474c46ebe962588e2f2ca406a70689afb5
+Current Hash: ccfc6ab3ab65db38b57d7ec1ea30dd474c46ebe962588e2f2ca406a70689afb5
+Status: INTEGRITY VERIFIED: File is unchanged.
